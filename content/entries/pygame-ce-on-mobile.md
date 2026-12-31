@@ -1,5 +1,5 @@
 Title: Pygame CE on mobile devices
-Date: 2026-12-31 11:00:00
+Date: 2026-12-31 12:46:00
 Summary: Ever wanted to write a mobile game using Python? Well, now you can. As an end-of-year holiday project, I have ported Pygame CE to iOS and Android. Here's a step-by-step guide to getting a Pygame CE app running on your own phone.
 
 I've been working on supporting Python on mobile platforms for almost 13 years. A lot of that work has been a slow grind, building tools and extending standards to allow for iOS and Android support.
